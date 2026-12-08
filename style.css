@@ -320,3 +320,10 @@ section{background:var(--paper)}
   .od-card{height:auto;justify-content:flex-start;gap:28px;top:calc(76px + var(--i) * 10px);margin-bottom:5vh}
   .od-name{padding-bottom:22px}
 }
+
+/* logos in the comp card */
+.stat dd.with-logo{display:flex;align-items:center;gap:10px}
+.stat-logo{width:26px;height:26px;border-radius:6px;object-fit:cover}
+.tool-icons{display:flex;gap:12px;margin-top:10px}
+.tool-icons img{width:30px;height:30px;object-fit:contain}
+.comp .stats{align-items:start}
